@@ -50,7 +50,7 @@ flowchart LR
 
 ---
 
-## 🖧 IT Infrastructure & Security — 7 Months Professional Experience
+## 🖧 IT Infrastructure & Security Professional Experience
 
 | Area | What I handle |
 |---|---|
