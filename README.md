@@ -17,8 +17,8 @@
 ```yaml
 name: Muhammad Tayyab
 roles:
-  - Backend AI Engineering Intern
-  - IT Support (7 months, company environments)
+  - Software Engineer
+  - IT Support Engineer
 education: BS Computer Science — University of Sargodha (2022 – 2026)
 expertise: [Networking, Security, Data Recovery, Local Hosting, Server Management, CCTV]
 currently_learning: [LangChain, RAG, Multi-Agent Systems, Deep Learning]
