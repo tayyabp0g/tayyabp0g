@@ -1,4 +1,4 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:2E9EF7&height=220&section=header&text=Muhammad%20Tayyab&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%2FML%20Engineer%20%7C%20IT%20Infrastructure%20%26%20Security%20%7C%20Backend%20Developer&descAlignY=58&descSize=18" />
+<img width="100%" src="./banner.svg" alt="Muhammad Tayyab" />
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=2E9EF7&center=true&vCenter=true&width=700&lines=Building+AI%2FML+systems+%2B+the+servers+they+run+on;Networking+%7C+Security+%7C+Data+Recovery;LangChain+%7C+RAG+%7C+Deep+Learning+%7C+FastAPI;Learning+in+public+%E2%80%94+documenting+every+step" alt="Typing SVG" />
@@ -50,7 +50,7 @@ flowchart LR
 
 ---
 
-## 🖧 IT Infrastructure & Security Professional Experience
+## 🖧 IT Infrastructure & Security — 7 Months Professional Experience
 
 | Area | What I handle |
 |---|---|
@@ -171,5 +171,3 @@ Open to opportunities in **AI/ML, backend, and IT infrastructure**.
   <a href="https://linkedin.com/in/muhammad-tayyab-12b816279">💼 LinkedIn</a> ·
   <a href="mailto:muhammadtayyab3753@gmail.com">📧 Email</a>
 </p>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2E9EF7,100:0F172A&height=100&section=footer" alt="" />
